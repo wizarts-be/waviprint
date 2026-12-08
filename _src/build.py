@@ -36,13 +36,17 @@ def head(title, desc, slug):
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:type" content="website">
-<meta property="og:image" content="assets/img/og-image.png">
+<meta property="og:image" content="https://waviprint.be/assets/img/og-image.png">
+<meta property="og:url" content="https://waviprint.be/">
+<meta property="og:locale" content="nl_BE">
+<link rel="canonical" href="https://waviprint.be/">
+<script type="application/ld+json">{{"@context": "https://schema.org", "@type": "Organization", "name": "Waviprint", "legalName": "Waviprint BV", "url": "https://waviprint.be/", "logo": "https://waviprint.be/assets/img/icone-512.png", "vatID": "BE1045970794", "telephone": "+32 498 05 66 74", "address": {{"@type": "PostalAddress", "streetAddress": "Boulevard de l'Europe 123", "postalCode": "1300", "addressLocality": "Wavre", "addressCountry": "BE"}}, "description": "Metalen dozen (onbedrukt of met UV-bedrukking), stickers op maat en geweven etiketten en badges."}}</script>
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/bricolage-grotesque-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/fonts.css">
 <link rel="stylesheet" href="assets/css/style.css">
 <script>document.documentElement.classList.add("js");setTimeout(function(){{if(!window.__wvReady)document.documentElement.classList.remove("js")}},3500);</script>
 </head>
@@ -130,7 +134,7 @@ FOOTER = """
     </div>
     <div class="footer-bottom">
       <span>© <span data-year>2026</span> Waviprint · Belgian custom printing</span>
-      <span>Gemaakt in België</span>
+      <span>Waviprint BV · Boulevard de l'Europe 123, 1300 Waver · Ondernemingsnummer BE 1045.970.794</span>
     </div>
   </div>
 </footer>
@@ -174,7 +178,7 @@ def build():
             body = body.replace("{{" + k + "}}", v)
         footer = FOOTER
         html = head(title, desc, slug) + nav(slug) + '\n<main id="main">\n' + body + "\n</main>\n" + footer
-        for asset in ("assets/css/style.css", "assets/js/art.js", "assets/js/main.js"):
+        for asset in ("assets/css/fonts.css", "assets/css/style.css", "assets/js/art.js", "assets/js/main.js"):
             v = hashlib.md5((OUT / asset).read_bytes()).hexdigest()[:8]
             html = html.replace(f'"{asset}"', f'"{asset}?v={v}"')
         (OUT / f"{slug}.html").write_text(html)
