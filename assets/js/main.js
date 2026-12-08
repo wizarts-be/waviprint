@@ -319,8 +319,8 @@
       return `
       <article class="model" data-vorm="${m.vorm}" data-model="${m.id}" data-reveal>
         <div class="model-photo">
-          <img class="mp mp--plain" src="assets/img/producten/modellen/${m.photo}-onbedrukt.jpg" width="900" height="900" alt="${m.name}, onbedrukt in ${shown}" loading="lazy" decoding="async">
-          <img class="mp mp--uv" src="assets/img/producten/modellen/${m.photo}-uv.jpg" width="900" height="900" alt="${m.name} met een voorbeeld van UV-bedrukking" loading="lazy" decoding="async">
+          <img class="mp mp--plain" src="assets/img/producten/modellen/${m.photo}-onbedrukt.webp" width="900" height="900" alt="${m.name}, onbedrukt in ${shown}" loading="lazy" decoding="async">
+          <img class="mp mp--uv" src="assets/img/producten/modellen/${m.photo}-uv.webp" width="900" height="900" alt="${m.name} met een voorbeeld van UV-bedrukking" loading="lazy" decoding="async">
           <span class="model-tag">${VORM[m.vorm]}</span>
         </div>
         <div class="model-body">
@@ -510,12 +510,12 @@
           const m = MODELS.find((x) => x.id === v("model"));
           const uv = v("bedrukking") === "uv";
           vis.innerHTML = m && m.photo
-            ? photo(`assets/img/producten/modellen/${m.photo}-${uv ? "uv" : "onbedrukt"}.jpg`, `${m.name}, ${uv ? "met UV-bedrukking" : "onbedrukt"}`)
-            : photo("assets/img/producten/dozen-onbedrukt-sfeer.jpg", "Metalen dozen");
+            ? photo(`assets/img/producten/modellen/${m.photo}-${uv ? "uv" : "onbedrukt"}.webp`, `${m.name}, ${uv ? "met UV-bedrukking" : "onbedrukt"}`)
+            : photo("assets/img/producten/dozen-onbedrukt-sfeer.webp", "Metalen dozen");
         } else if (cat === "stickers") {
-          vis.innerHTML = photo("assets/img/producten/stickers-detail.jpg", "Stickers op maat");
+          vis.innerHTML = photo("assets/img/producten/stickers-detail.webp", "Stickers op maat");
         } else if (cat === "badges") {
-          vis.innerHTML = photo("assets/img/producten/badges-detail.jpg", "Geweven badges");
+          vis.innerHTML = photo("assets/img/producten/badges-detail.webp", "Geweven badges");
         } else {
           vis.innerHTML = `<img src="assets/img/waviprint-symbole-couleur.svg" alt="" style="width:30%">`;
         }

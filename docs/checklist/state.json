@@ -445,7 +445,7 @@
   "PERF-01": {
    "status": "ok",
    "msgs": [
-    "OK: TTFB 115 ms (1 meting vanaf deze machine, geen gemiddelde)"
+    "OK: TTFB 119 ms (1 meting vanaf deze machine, geen gemiddelde)"
    ]
   },
   "PERF-02": {
@@ -491,27 +491,27 @@
    ]
   },
   "IMG-01": {
-   "status": "fail",
+   "status": "ok",
    "msgs": [
-    "FAIL: 2 van 13 beelden > 200 KB: badges-geweven.jpg 229 KB; dozen-thee.jpg 206 KB"
+    "OK: 0 van 13 beelden > 200 KB"
    ]
   },
   "IMG-11": {
    "status": "warn",
    "msgs": [
-    "WARN: 6 van 13 beelden > 100 KB: badges-geweven.jpg 229 KB; dozen-thee.jpg 206 KB; stickers.jpg 153 KB; dozen-onbedrukt-sfeer.jpg 148 KB; dozen-uv-blik.jpg 141 KB"
+    "WARN: 1 van 13 beelden > 100 KB: badges-geweven.webp 138 KB"
    ]
   },
   "IMG-02": {
    "status": "info",
    "msgs": [
-    "INFO: totaal 1.1 MB voor 13 beelden (0 gemeten als grootste AVIF/WebP-variant uit <picture>, rest als src; mobiel laadt via srcset mogelijk kleinere varianten)"
+    "INFO: totaal 517 KB voor 13 beelden (0 gemeten als grootste AVIF/WebP-variant uit <picture>, rest als src; mobiel laadt via srcset mogelijk kleinere varianten)"
    ]
   },
   "IMG-03": {
-   "status": "warn",
+   "status": "ok",
    "msgs": [
-    "WARN: 8 van 13 beelden in JPG/PNG/GIF zonder AVIF/WebP-alternatief"
+    "OK: 0 van 13 beelden in JPG/PNG/GIF zonder AVIF/WebP-alternatief"
    ]
   },
   "IMG-04": {
@@ -539,21 +539,21 @@
    ]
   },
   "IMG-08": {
-   "status": "ok",
+   "status": "warn",
    "msgs": [
-    "OK: cache-control beelden: public, max-age=31536000"
+    "WARN: cache-control beelden: private, no-cache, no-store, must-revalidate, max-age=0"
    ]
   },
   "PERF-10": {
    "status": "warn",
    "msgs": [
-    "WARN: Lighthouse mobiel (lab, 1 run): score 84; LCP 4.5 s, CLS 0.002, TBT 50 ms, gewicht Total size was 1,279 KiB (doel ≥ 90 en LCP ≤ 2,5 s)"
+    "WARN: Lighthouse mobiel (lab, 1 run): score 88; LCP 3.8 s, CLS 0.002, TBT 50 ms, gewicht Total size was 829 KiB (doel ≥ 90 en LCP ≤ 2,5 s)"
    ]
   },
   "PERF-14": {
    "status": "warn",
    "msgs": [
-    "WARN: score 84 / LCP 4.5 s t.o.v. bouwbudget ≥ 95 / < 2,0 s"
+    "WARN: score 88 / LCP 3.8 s t.o.v. bouwbudget ≥ 95 / < 2,0 s"
    ]
   },
   "WCAG-01": {
@@ -643,7 +643,7 @@
   "GA4-01": "fail",
   "PRIV-02": "ok",
   "PRIV-03": "todo",
-  "GSC-01": "todo",
+  "GSC-01": "ok",
   "PRIV-01": "warn",
   "PRIV-04": "ok",
   "PRIV-05": "warn",
@@ -663,9 +663,9 @@
   "SEC-19": "ok",
   "SEC-25": "info",
   "PERF-12": "ok",
-  "SEO-23": "ok",
+  "SEO-23": "warn",
   "SEO-24": "info",
-  "SEO-22": "info",
+  "SEO-22": "ok",
   "CQA-01": "ok",
   "CQA-02": "ok",
   "CQA-04": "ok",
@@ -675,16 +675,18 @@
   "PERF-03": "ok",
   "PERF-06": "ok",
   "PRIV-16": "ok",
+  "PERF-08": "ok",
+  "PERF-09": "ok",
   "PERF-04": "ok",
-  "IMG-01": "ok",
-  "IMG-11": "ok",
+  "IMG-01": "fail",
+  "IMG-11": "warn",
   "IMG-02": "info",
-  "IMG-03": "ok",
+  "IMG-03": "warn",
   "IMG-04": "warn",
   "IMG-05": "warn",
   "IMG-06": "ok",
   "IMG-07": "warn",
-  "IMG-08": "warn",
+  "IMG-08": "ok",
   "PERF-10": "warn",
   "PERF-14": "warn",
   "WCAG-01": "warn",
@@ -707,12 +709,16 @@
   {
    "at": "2026-12-08T16:46:45",
    "url": "https://waviprint.be"
+  },
+  {
+   "at": "2026-12-08T16:49:27",
+   "url": "https://waviprint.be"
   }
  ],
  "paths": [
   "privacy.html"
  ],
  "eaa": false,
- "last_run": "2026-12-08T16:46:45",
+ "last_run": "2026-12-08T16:49:27",
  "domain": "waviprint.be"
 }
