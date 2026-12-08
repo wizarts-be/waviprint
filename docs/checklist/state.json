@@ -2,13 +2,27 @@
  "site": "waviprint.be",
  "url": "https://waviprint.be",
  "args": [],
- "manual": {},
- "na": {},
+ "manual": {
+  "LEG-03": {
+   "status": "ok",
+   "note": "footer: Waviprint BV, Boulevard de l'Europe 123, 1300 Waver, BE 1045.970.794 (scan herkent 'Boulevard' niet); gecontroleerd 8/12",
+   "by": "Claude",
+   "checked_at": "2026-12-08T16:47:07",
+   "expires": "2027-06-06T16:47:07"
+  }
+ },
+ "na": {
+  "PRIV-05": {
+   "reden": "site zet geen cookies (document.cookie leeg, gemeten 8/12 in Chrome); cookies vermeld in privacypagina",
+   "op": "2026-12-08T16:47:07"
+  }
+ },
  "auto": {
   "SEO-00": {
    "status": "ok",
    "msgs": [
-    "OK: https://waviprint.be → HTTP 200 (eindadres https://waviprint.be)"
+    "OK: https://waviprint.be → HTTP 200 (eindadres https://waviprint.be)",
+    "OK: privacy.html: HTTP 200, title 18t “Even geduld…Loader”, description 0t, H1×0"
    ]
   },
   "SEC-01": {
@@ -87,7 +101,7 @@
   "SEO-11": {
    "status": "ok",
    "msgs": [
-    "OK: sitemap https://waviprint.be/sitemap.xml: HTTP 200, 1 <loc>"
+    "OK: sitemap https://waviprint.be/sitemap.xml: HTTP 200, 2 <loc>"
    ]
   },
   "SEO-12": {
@@ -135,7 +149,7 @@
   "GEO-03": {
    "status": "ok",
    "msgs": [
-    "OK: 3003 tekens zichtbare tekst in server-HTML (zonder JS)"
+    "OK: 3004 tekens zichtbare tekst in server-HTML (zonder JS)"
    ]
   },
   "GEO-04": {
@@ -267,9 +281,9 @@
    ]
   },
   "GSC-01": {
-   "status": "todo",
+   "status": "ok",
    "msgs": [
-    "MANUAL: verificatie: meta=nee, DNS TXT=0: mogelijk via GA/GTM of domeinproperty elders: nakijken in GSC"
+    "OK: verificatie: meta=nee, DNS TXT=1"
    ]
   },
   "PRIV-01": {
@@ -279,9 +293,9 @@
    ]
   },
   "PRIV-04": {
-   "status": "fail",
+   "status": "ok",
    "msgs": [
-    "FAIL: geen link naar privacybeleid op de homepage"
+    "OK: privacybeleid privacy.html: HTTP 200, 1498 tekens"
    ]
   },
   "PRIV-05": {
@@ -291,9 +305,15 @@
    ]
   },
   "PRIV-12": {
-   "status": "todo",
+   "status": "ok",
    "msgs": [
-    "MANUAL: geen leesbaar beleid gevonden: inhoud niet te toetsen"
+    "OK: alle gedetecteerde tools staan in het beleid (geen third-party tools gedetecteerd)"
+   ]
+  },
+  "PRIV-11": {
+   "status": "warn",
+   "msgs": [
+    "WARN: privacybeleid noemt geen bewaartermijn (AVG art. 13.2.a)"
    ]
   },
   "SEO-21": {
@@ -311,7 +331,7 @@
   "LEG-02": {
    "status": "ok",
    "msgs": [
-    "OK: e-mailadres: celine@belgosweet.be"
+    "OK: e-mailadres: info@waviprint.be"
    ]
   },
   "LEG-03": {
@@ -347,7 +367,7 @@
   "DOM-01": {
    "status": "info",
    "msgs": [
-    "INFO: nameservers: ns3.hosted-power.com., ns2.hosted-power.com., ns1.hosted-power.com. | registrant, auto-renew en transfer lock: nakijken bij registrar (whois .be toont geen vervaldatum)"
+    "INFO: nameservers: ns2.hosted-power.com., ns1.hosted-power.com., ns3.hosted-power.com. | registrant, auto-renew en transfer lock: nakijken bij registrar (whois .be toont geen vervaldatum)"
    ]
   },
   "SEC-17": {
@@ -395,7 +415,7 @@
   "SEO-22": {
    "status": "ok",
    "msgs": [
-    "OK: 1 lastmod-waarden, 1 verschillend"
+    "OK: 2 lastmod-waarden, 1 verschillend"
    ]
   },
   "CQA-01": {
@@ -425,7 +445,7 @@
   "PERF-01": {
    "status": "ok",
    "msgs": [
-    "OK: TTFB 118 ms (1 meting vanaf deze machine, geen gemiddelde)"
+    "OK: TTFB 115 ms (1 meting vanaf deze machine, geen gemiddelde)"
    ]
   },
   "PERF-02": {
@@ -471,27 +491,27 @@
    ]
   },
   "IMG-01": {
-   "status": "ok",
+   "status": "fail",
    "msgs": [
-    "OK: 0 van 13 beelden > 200 KB"
+    "FAIL: 2 van 13 beelden > 200 KB: badges-geweven.jpg 229 KB; dozen-thee.jpg 206 KB"
    ]
   },
   "IMG-11": {
    "status": "warn",
    "msgs": [
-    "WARN: 2 van 13 beelden > 100 KB: dozen-onbedrukt-sfeer.jpg 148 KB; badges-detail.jpg 115 KB"
+    "WARN: 6 van 13 beelden > 100 KB: badges-geweven.jpg 229 KB; dozen-thee.jpg 206 KB; stickers.jpg 153 KB; dozen-onbedrukt-sfeer.jpg 148 KB; dozen-uv-blik.jpg 141 KB"
    ]
   },
   "IMG-02": {
    "status": "info",
    "msgs": [
-    "INFO: totaal 481 KB voor 13 beelden (0 gemeten als grootste AVIF/WebP-variant uit <picture>, rest als src; mobiel laadt via srcset mogelijk kleinere varianten)"
+    "INFO: totaal 1.1 MB voor 13 beelden (0 gemeten als grootste AVIF/WebP-variant uit <picture>, rest als src; mobiel laadt via srcset mogelijk kleinere varianten)"
    ]
   },
   "IMG-03": {
    "status": "warn",
    "msgs": [
-    "WARN: 4 van 13 beelden in JPG/PNG/GIF zonder AVIF/WebP-alternatief"
+    "WARN: 8 van 13 beelden in JPG/PNG/GIF zonder AVIF/WebP-alternatief"
    ]
   },
   "IMG-04": {
@@ -519,15 +539,15 @@
    ]
   },
   "IMG-08": {
-   "status": "warn",
+   "status": "ok",
    "msgs": [
-    "WARN: cache-control beelden: private, no-cache, no-store, must-revalidate, max-age=0"
+    "OK: cache-control beelden: public, max-age=31536000"
    ]
   },
   "PERF-10": {
    "status": "warn",
    "msgs": [
-    "WARN: Lighthouse mobiel (lab, 1 run): score 84; LCP 4.5 s, CLS 0.002, TBT 60 ms, gewicht Total size was 1,279 KiB (doel ≥ 90 en LCP ≤ 2,5 s)"
+    "WARN: Lighthouse mobiel (lab, 1 run): score 84; LCP 4.5 s, CLS 0.002, TBT 50 ms, gewicht Total size was 1,279 KiB (doel ≥ 90 en LCP ≤ 2,5 s)"
    ]
   },
   "PERF-14": {
@@ -579,15 +599,120 @@
    ]
   }
  },
- "auto_prev": {},
+ "auto_prev": {
+  "SEO-00": "ok",
+  "SEC-01": "ok",
+  "SEO-01": "ok",
+  "SEC-02": "ok",
+  "SEO-02": "ok",
+  "SEO-27": "warn",
+  "SEO-03": "ok",
+  "SEO-04": "ok",
+  "SEO-05": "ok",
+  "SEO-06": "ok",
+  "SEO-07": "ok",
+  "SEO-08": "ok",
+  "SEO-10": "ok",
+  "SEO-11": "ok",
+  "SEO-12": "ok",
+  "WCAG-03": "ok",
+  "SD-01": "ok",
+  "SD-02": "ok",
+  "SD-03": "todo",
+  "GEO-01": "warn",
+  "GEO-02": "ok",
+  "GEO-03": "ok",
+  "GEO-04": "todo",
+  "FORM-01": "info",
+  "FORM-02": "info",
+  "FORM-03": "ok",
+  "FORM-05": "ok",
+  "FORM-04": "ok",
+  "FORM-06": "todo",
+  "SEC-03": "ok",
+  "SEC-04": "warn",
+  "SEC-05": "ok",
+  "SEC-06": "ok",
+  "SEC-07": "ok",
+  "SEC-08": "ok",
+  "SEC-09": "ok",
+  "SEC-10": "ok",
+  "SEC-11": "ok",
+  "SEC-12": "ok",
+  "SEC-ST-00": "info",
+  "GA4-01": "fail",
+  "PRIV-02": "ok",
+  "PRIV-03": "todo",
+  "GSC-01": "todo",
+  "PRIV-01": "warn",
+  "PRIV-04": "ok",
+  "PRIV-05": "warn",
+  "PRIV-12": "ok",
+  "PRIV-11": "warn",
+  "SEO-21": "ok",
+  "LEG-01": "ok",
+  "LEG-02": "ok",
+  "LEG-03": "todo",
+  "LEG-04": "warn",
+  "LEG-06": "info",
+  "DOM-03": "warn",
+  "DOM-04": "info",
+  "DOM-01": "info",
+  "SEC-17": "info",
+  "SEC-18": "warn",
+  "SEC-19": "ok",
+  "SEC-25": "info",
+  "PERF-12": "ok",
+  "SEO-23": "ok",
+  "SEO-24": "info",
+  "SEO-22": "info",
+  "CQA-01": "ok",
+  "CQA-02": "ok",
+  "CQA-04": "ok",
+  "CQA-05": "ok",
+  "PERF-01": "ok",
+  "PERF-02": "fail",
+  "PERF-03": "ok",
+  "PERF-06": "ok",
+  "PRIV-16": "ok",
+  "PERF-04": "ok",
+  "IMG-01": "ok",
+  "IMG-11": "ok",
+  "IMG-02": "info",
+  "IMG-03": "ok",
+  "IMG-04": "warn",
+  "IMG-05": "warn",
+  "IMG-06": "ok",
+  "IMG-07": "warn",
+  "IMG-08": "warn",
+  "PERF-10": "warn",
+  "PERF-14": "warn",
+  "WCAG-01": "warn",
+  "WCAG-02": "fail",
+  "PERF-11": "info",
+  "PERF-05": "warn",
+  "WCAG-04": "ok",
+  "WCAG-05": "ok",
+  "WCAG-06": "ok"
+ },
  "runs": [
   {
    "at": "2026-12-08T12:41:10",
    "url": "https://waviprint.be"
+  },
+  {
+   "at": "2026-12-08T16:37:20",
+   "url": "https://waviprint.be"
+  },
+  {
+   "at": "2026-12-08T16:46:45",
+   "url": "https://waviprint.be"
   }
  ],
- "paths": [],
+ "paths": [
+  "privacy.html"
+ ],
  "eaa": false,
- "last_run": "2026-12-08T12:41:10",
+ "last_run": "2026-12-08T16:46:45",
  "domain": "waviprint.be"
 }
