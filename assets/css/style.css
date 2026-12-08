@@ -1407,3 +1407,8 @@ a, button, [role="tab"], .choice label, .cat-option label, .x-col, .wi { cursor:
 /* Alle knoppen: Soleil bij hover (op een gele achtergrond: crème) */
 .btn:hover, .btn:focus-visible { --btn-bg: var(--sun); --btn-fg: var(--ink); --btn-dot: var(--ink-10); }
 .poster--sun .btn:hover, .poster--sun .btn:focus-visible, .btn--sun:hover { --btn-bg: var(--cream); --btn-fg: var(--ink); }
+
+/* Privacypagina */
+.legal h2 { font-size: var(--fs-h3); margin-top: 2.75rem; }
+.legal a { text-decoration: underline; text-underline-offset: .2em; }
+.footer-bottom a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }

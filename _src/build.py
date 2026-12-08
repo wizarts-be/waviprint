@@ -8,6 +8,8 @@ SRC = pathlib.Path(__file__).parent / "pages"
 PAGES = [
     ("index", "Waviprint · Metalen dozen, stickers en geweven badges op maat",
      "Waviprint is een Belgisch bedrijf voor metalen dozen (onbedrukt of met UV-bedrukking), stickers op maat en geweven etiketten en badges."),
+    ("privacy", "Privacy · Waviprint",
+     "Hoe Waviprint omgaat met de gegevens die je doorgeeft als je mailt, belt of een offerte vraagt."),
     ]
 
 # One-pager: navigatie scrolt naar secties op de homepagina (volledige site staat op branch full-site)
@@ -91,7 +93,7 @@ def nav(slug):
   </nav>
   <div>
     <div class="menu-foot">
-      <a href="mailto:celine@belgosweet.be">celine@belgosweet.be</a>
+      <a href="mailto:info@waviprint.be">info@waviprint.be</a>
       <a href="tel:+32498056674">+32 498 05 66 74</a>
     </div>
     <div class="waves waves--loop" data-waves="brand" data-stroke="22" data-gap="48" data-amp="20"></div>
@@ -128,13 +130,13 @@ FOOTER = """
         <ul>
           <li>Céline Saelens</li>
           <li><a href="tel:+32498056674">+32 498 05 66 74</a></li>
-          <li><a href="mailto:celine@belgosweet.be">celine@belgosweet.be</a></li>
+          <li><a href="mailto:info@waviprint.be">info@waviprint.be</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
       <span>© <span data-year>2026</span> Waviprint · Belgian custom printing</span>
-      <span>Waviprint BV · Boulevard de l'Europe 123, 1300 Waver · Ondernemingsnummer BE 1045.970.794</span>
+      <span>Waviprint BV · Boulevard de l'Europe 123, 1300 Waver · Ondernemingsnummer BE 1045.970.794 · <a href="privacy.html">Privacy</a></span>
     </div>
   </div>
 </footer>
@@ -181,6 +183,11 @@ def build():
         for asset in ("assets/css/fonts.css", "assets/css/style.css", "assets/js/art.js", "assets/js/main.js"):
             v = hashlib.md5((OUT / asset).read_bytes()).hexdigest()[:8]
             html = html.replace(f'"{asset}"', f'"{asset}?v={v}"')
+        if slug != "index":
+            # Ankers van de one-pager verwijzen vanaf een subpagina naar de homepagina
+            html = html.replace('href="#', 'href="/#').replace('href="/#main"', 'href="#main"')
+            html = html.replace('<link rel="canonical" href="https://waviprint.be/">', f'<link rel="canonical" href="https://waviprint.be/{slug}.html">')
+            html = html.replace('<meta property="og:url" content="https://waviprint.be/">', f'<meta property="og:url" content="https://waviprint.be/{slug}.html">')
         (OUT / f"{slug}.html").write_text(html)
         print("✓", slug)
 
