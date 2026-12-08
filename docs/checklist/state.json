@@ -1,0 +1,593 @@
+{
+ "site": "waviprint.be",
+ "url": "https://waviprint.be",
+ "args": [],
+ "manual": {},
+ "na": {},
+ "auto": {
+  "SEO-00": {
+   "status": "ok",
+   "msgs": [
+    "OK: https://waviprint.be → HTTP 200 (eindadres https://waviprint.be)"
+   ]
+  },
+  "SEC-01": {
+   "status": "ok",
+   "msgs": [
+    "OK: http → https met 301"
+   ]
+  },
+  "SEO-01": {
+   "status": "ok",
+   "msgs": [
+    "OK: www.waviprint.be → https://waviprint.be/ (301)"
+   ]
+  },
+  "SEC-02": {
+   "status": "ok",
+   "msgs": [
+    "OK: TLS-cert geldig, verloopt over 89 dagen (2027-03-08)"
+   ]
+  },
+  "SEO-02": {
+   "status": "ok",
+   "msgs": [
+    "OK: title aanwezig: “Waviprint · Metalen dozen, stickers en geweven badges op maat”"
+   ]
+  },
+  "SEO-27": {
+   "status": "warn",
+   "msgs": [
+    "WARN: title 61 tekens (richtwaarde 30-60)"
+   ]
+  },
+  "SEO-03": {
+   "status": "ok",
+   "msgs": [
+    "OK: meta description 135 tekens"
+   ]
+  },
+  "SEO-04": {
+   "status": "ok",
+   "msgs": [
+    "OK: canonical https://waviprint.be/"
+   ]
+  },
+  "SEO-05": {
+   "status": "ok",
+   "msgs": [
+    "OK: geen noindex"
+   ]
+  },
+  "SEO-06": {
+   "status": "ok",
+   "msgs": [
+    "OK: 1 × H1: “Drie dingen.\n      Eén adres.”"
+   ]
+  },
+  "SEO-07": {
+   "status": "ok",
+   "msgs": [
+    "OK: html lang='nl-BE'"
+   ]
+  },
+  "SEO-08": {
+   "status": "ok",
+   "msgs": [
+    "OK: OG-tags volledig",
+    "OK: og:image HTTP 200, 1640×624"
+   ]
+  },
+  "SEO-10": {
+   "status": "ok",
+   "msgs": [
+    "OK: robots.txt aanwezig, sitemap: https://waviprint.be/sitemap.xml"
+   ]
+  },
+  "SEO-11": {
+   "status": "ok",
+   "msgs": [
+    "OK: sitemap https://waviprint.be/sitemap.xml: HTTP 200, 1 <loc>"
+   ]
+  },
+  "SEO-12": {
+   "status": "ok",
+   "msgs": [
+    "OK: onbestaande URL geeft HTTP 404 (verwacht 404)"
+   ]
+  },
+  "WCAG-03": {
+   "status": "ok",
+   "msgs": [
+    "OK: 17 img, 0 zonder alt-attribuut"
+   ]
+  },
+  "SD-01": {
+   "status": "ok",
+   "msgs": [
+    "OK: 1 JSON-LD-blok(ken), 0 ongeldig; types: Organization, PostalAddress"
+   ]
+  },
+  "SD-02": {
+   "status": "ok",
+   "msgs": [
+    "OK: Organization/LocalBusiness aanwezig"
+   ]
+  },
+  "SD-03": {
+   "status": "todo",
+   "msgs": [
+    "MANUAL: valideer in Rich Results Test + validator.schema.org"
+   ]
+  },
+  "GEO-01": {
+   "status": "warn",
+   "msgs": [
+    "WARN: llms.txt HTTP 404"
+   ]
+  },
+  "GEO-02": {
+   "status": "ok",
+   "msgs": [
+    "OK: geen AI-crawlers geblokkeerd in robots.txt"
+   ]
+  },
+  "GEO-03": {
+   "status": "ok",
+   "msgs": [
+    "OK: 3003 tekens zichtbare tekst in server-HTML (zonder JS)"
+   ]
+  },
+  "GEO-04": {
+   "status": "todo",
+   "msgs": [
+    "MANUAL: FAQ/kernantwoorden: inhoudelijk nakijken"
+   ]
+  },
+  "FORM-01": {
+   "status": "info",
+   "msgs": [
+    "INFO: form action=(zelfde pagina/JS) method=get"
+   ]
+  },
+  "FORM-02": {
+   "status": "info",
+   "msgs": [
+    "INFO: [waviprint.be] MX: 0 waviprint.be."
+   ]
+  },
+  "FORM-03": {
+   "status": "ok",
+   "msgs": [
+    "OK: SPF: v=spf1 +a +mx +ip4:94.237.7.225 ~all"
+   ]
+  },
+  "FORM-05": {
+   "status": "ok",
+   "msgs": [
+    "OK: DMARC: v=DMARC1; p=none;: p=none: monitoren, later aanscherpen"
+   ]
+  },
+  "FORM-04": {
+   "status": "ok",
+   "msgs": [
+    "OK: DKIM-selectors gevonden: default"
+   ]
+  },
+  "FORM-06": {
+   "status": "todo",
+   "msgs": [
+    "MANUAL: verstuur een testformulier en controleer headers (SPF/DKIM/DMARC pass) + spamscore via mail-tester.com"
+   ]
+  },
+  "SEC-03": {
+   "status": "ok",
+   "msgs": [
+    "OK: HSTS: max-age=31536000"
+   ]
+  },
+  "SEC-04": {
+   "status": "warn",
+   "msgs": [
+    "WARN: content-security-policy: ontbreekt"
+   ]
+  },
+  "SEC-05": {
+   "status": "ok",
+   "msgs": [
+    "OK: x-content-type-options: nosniff"
+   ]
+  },
+  "SEC-06": {
+   "status": "ok",
+   "msgs": [
+    "OK: referrer-policy: strict-origin-when-cross-origin"
+   ]
+  },
+  "SEC-07": {
+   "status": "ok",
+   "msgs": [
+    "OK: permissions-policy: camera=(), microphone=(), geolocation=()"
+   ]
+  },
+  "SEC-08": {
+   "status": "ok",
+   "msgs": [
+    "OK: clickjacking-bescherming: SAMEORIGIN"
+   ]
+  },
+  "SEC-09": {
+   "status": "ok",
+   "msgs": [
+    "OK: geen versienummers in Server/X-Powered-By"
+   ]
+  },
+  "SEC-10": {
+   "status": "ok",
+   "msgs": [
+    "OK: /.git/HEAD niet publiek (HTTP 403)"
+   ]
+  },
+  "SEC-11": {
+   "status": "ok",
+   "msgs": [
+    "OK: /.env niet publiek (HTTP 403)"
+   ]
+  },
+  "SEC-12": {
+   "status": "ok",
+   "msgs": [
+    "OK: /composer.json niet publiek (HTTP 404)",
+    "OK: /.DS_Store niet publiek (HTTP 404)",
+    "OK: /phpinfo.php niet publiek (HTTP 404)"
+   ]
+  },
+  "SEC-ST-00": {
+   "status": "info",
+   "msgs": [
+    "INFO: geen WordPress gedetecteerd → zie domeinen/05-security.md § Statisch / PHP"
+   ]
+  },
+  "GA4-01": {
+   "status": "fail",
+   "msgs": [
+    "FAIL: geen GA4/GTM in server-HTML"
+   ]
+  },
+  "PRIV-02": {
+   "status": "ok",
+   "msgs": [
+    "OK: geen tracking-cookies in server-response; Set-Cookie: geen"
+   ]
+  },
+  "PRIV-03": {
+   "status": "todo",
+   "msgs": [
+    "MANUAL: in een privévenster: DevTools → Application → Cookies vóór klik op de banner; enkel functionele cookies toegelaten"
+   ]
+  },
+  "GSC-01": {
+   "status": "todo",
+   "msgs": [
+    "MANUAL: verificatie: meta=nee, DNS TXT=0: mogelijk via GA/GTM of domeinproperty elders: nakijken in GSC"
+   ]
+  },
+  "PRIV-01": {
+   "status": "warn",
+   "msgs": [
+    "WARN: geen tracking en geen banner: nu correct. Hangt aan GA4-01: komt er GA4/GTM, dan moeten banner (PRIV-07..10) en Consent Mode v2 (GA4-03) mee in dezelfde ingreep. Kiest de klant cookieloze meting (bv. Plausible), dan geen banner"
+   ]
+  },
+  "PRIV-04": {
+   "status": "fail",
+   "msgs": [
+    "FAIL: geen link naar privacybeleid op de homepage"
+   ]
+  },
+  "PRIV-05": {
+   "status": "warn",
+   "msgs": [
+    "WARN: geen link naar cookiebeleid op de homepage"
+   ]
+  },
+  "PRIV-12": {
+   "status": "todo",
+   "msgs": [
+    "MANUAL: geen leesbaar beleid gevonden: inhoud niet te toetsen"
+   ]
+  },
+  "SEO-21": {
+   "status": "ok",
+   "msgs": [
+    "OK: interne links op /: geen 404's (enkel deze pagina; volledige crawl: linkinator)"
+   ]
+  },
+  "LEG-01": {
+   "status": "ok",
+   "msgs": [
+    "OK: ondernemings-/btw-nummer zichtbaar: BE 1045.970.794"
+   ]
+  },
+  "LEG-02": {
+   "status": "ok",
+   "msgs": [
+    "OK: e-mailadres: celine@belgosweet.be"
+   ]
+  },
+  "LEG-03": {
+   "status": "todo",
+   "msgs": [
+    "MANUAL: geen straat + nr + postcode herkend: nakijken (adres is verplicht, zie 10-wettelijk.md)"
+   ]
+  },
+  "LEG-04": {
+   "status": "warn",
+   "msgs": [
+    "WARN: geen link naar voorwaarden/disclaimer (niet verplicht; wel als de klant voorwaarden hanteert)"
+   ]
+  },
+  "LEG-06": {
+   "status": "info",
+   "msgs": [
+    "INFO: 'Site by Wizarts' niet gevonden"
+   ]
+  },
+  "DOM-03": {
+   "status": "warn",
+   "msgs": [
+    "WARN: geen CAA-record (elke CA mag certificaten uitgeven)"
+   ]
+  },
+  "DOM-04": {
+   "status": "info",
+   "msgs": [
+    "INFO: DNSSEC niet actief (geen DS bij de registry): enkel aanzetten als host en registrar het samen ondersteunen"
+   ]
+  },
+  "DOM-01": {
+   "status": "info",
+   "msgs": [
+    "INFO: nameservers: ns3.hosted-power.com., ns2.hosted-power.com., ns1.hosted-power.com. | registrant, auto-renew en transfer lock: nakijken bij registrar (whois .be toont geen vervaldatum)"
+   ]
+  },
+  "SEC-17": {
+   "status": "info",
+   "msgs": [
+    "INFO: geen security.txt (HTTP 404): aanbevolen, RFC 9116"
+   ]
+  },
+  "SEC-18": {
+   "status": "warn",
+   "msgs": [
+    "WARN: 4 externe scripts/CSS zonder integrity; statische CDN-bestanden zonder SRI: cdnjs.cloudflare.com, unpkg.com"
+   ]
+  },
+  "SEC-19": {
+   "status": "ok",
+   "msgs": [
+    "OK: 0 http://-verwijzingen op https-pagina"
+   ]
+  },
+  "SEC-25": {
+   "status": "info",
+   "msgs": [
+    "INFO: Cross-Origin-Opener-Policy: ontbreekt (nice to have)"
+   ]
+  },
+  "PERF-12": {
+   "status": "ok",
+   "msgs": [
+    "OK: HTTP/2"
+   ]
+  },
+  "SEO-23": {
+   "status": "warn",
+   "msgs": [
+    "WARN: favicon 32×32 (HTTP 200): Google raadt vierkant en ≥ 48×48 aan"
+   ]
+  },
+  "SEO-24": {
+   "status": "info",
+   "msgs": [
+    "INFO: ontbreekt: manifest"
+   ]
+  },
+  "SEO-22": {
+   "status": "ok",
+   "msgs": [
+    "OK: 1 lastmod-waarden, 1 verschillend"
+   ]
+  },
+  "CQA-01": {
+   "status": "ok",
+   "msgs": [
+    "OK: geen placeholder-/staging-restanten gevonden"
+   ]
+  },
+  "CQA-02": {
+   "status": "ok",
+   "msgs": [
+    "OK: klikbaar: tel 2×, mailto 2×, WhatsApp 0×; nummers: +32498056674"
+   ]
+  },
+  "CQA-04": {
+   "status": "ok",
+   "msgs": [
+    "OK: geen debugrestanten in HTML"
+   ]
+  },
+  "CQA-05": {
+   "status": "ok",
+   "msgs": [
+    "OK: 0 van 6 alt-teksten lijken bestandsnamen"
+   ]
+  },
+  "PERF-01": {
+   "status": "ok",
+   "msgs": [
+    "OK: TTFB 118 ms (1 meting vanaf deze machine, geen gemiddelde)"
+   ]
+  },
+  "PERF-02": {
+   "status": "fail",
+   "msgs": [
+    "FAIL: HTML-compressie: geen; 18 KB over de lijn"
+   ]
+  },
+  "PERF-03": {
+   "status": "ok",
+   "msgs": [
+    "OK: 0 render-blokkerende scripts in <head> (zonder async/defer); 2 stylesheets, 6 externe scripts"
+   ]
+  },
+  "PERF-06": {
+   "status": "ok",
+   "msgs": [
+    "OK: geen Google Fonts-CDN in HTML of 2 stylesheets (fonts die JS pas na laden injecteert: controleer in DevTools → Network → Font)"
+   ]
+  },
+  "PRIV-16": {
+   "status": "ok",
+   "msgs": [
+    "OK: geen Google Fonts-CDN gevonden"
+   ]
+  },
+  "PERF-08": {
+   "status": "ok",
+   "msgs": [
+    "OK: 8 @font-face: 8 met WOFF2, 8 met font-display swap/optional/fallback; families: Bricolage Grotesque, Inter"
+   ]
+  },
+  "PERF-09": {
+   "status": "ok",
+   "msgs": [
+    "OK: 2 font-preload(s)"
+   ]
+  },
+  "PERF-04": {
+   "status": "ok",
+   "msgs": [
+    "OK: cache-control asset (gsap.min.js): no-transform, public, s-maxage=30672000, max-age=30672000, immutable"
+   ]
+  },
+  "IMG-01": {
+   "status": "ok",
+   "msgs": [
+    "OK: 0 van 13 beelden > 200 KB"
+   ]
+  },
+  "IMG-11": {
+   "status": "warn",
+   "msgs": [
+    "WARN: 2 van 13 beelden > 100 KB: dozen-onbedrukt-sfeer.jpg 148 KB; badges-detail.jpg 115 KB"
+   ]
+  },
+  "IMG-02": {
+   "status": "info",
+   "msgs": [
+    "INFO: totaal 481 KB voor 13 beelden (0 gemeten als grootste AVIF/WebP-variant uit <picture>, rest als src; mobiel laadt via srcset mogelijk kleinere varianten)"
+   ]
+  },
+  "IMG-03": {
+   "status": "warn",
+   "msgs": [
+    "WARN: 4 van 13 beelden in JPG/PNG/GIF zonder AVIF/WebP-alternatief"
+   ]
+  },
+  "IMG-04": {
+   "status": "warn",
+   "msgs": [
+    "WARN: 4 van 17 <img> zonder width+height (CLS-risico)"
+   ]
+  },
+  "IMG-05": {
+   "status": "warn",
+   "msgs": [
+    "WARN: 10 van 17 bitmapbeelden zonder srcset (geen responsieve varianten)"
+   ]
+  },
+  "IMG-06": {
+   "status": "ok",
+   "msgs": [
+    "OK: eerste beeld niet lazy (fetchpriority=high overwegen als het LCP-beeld is)"
+   ]
+  },
+  "IMG-07": {
+   "status": "warn",
+   "msgs": [
+    "WARN: 7 van 16 beelden na het eerste met loading=lazy"
+   ]
+  },
+  "IMG-08": {
+   "status": "warn",
+   "msgs": [
+    "WARN: cache-control beelden: private, no-cache, no-store, must-revalidate, max-age=0"
+   ]
+  },
+  "PERF-10": {
+   "status": "warn",
+   "msgs": [
+    "WARN: Lighthouse mobiel (lab, 1 run): score 84; LCP 4.5 s, CLS 0.002, TBT 60 ms, gewicht Total size was 1,279 KiB (doel ≥ 90 en LCP ≤ 2,5 s)"
+   ]
+  },
+  "PERF-14": {
+   "status": "warn",
+   "msgs": [
+    "WARN: score 84 / LCP 4.5 s t.o.v. bouwbudget ≥ 95 / < 2,0 s"
+   ]
+  },
+  "WCAG-01": {
+   "status": "warn",
+   "msgs": [
+    "WARN: Lighthouse toegankelijkheid (axe-regels, mobiel): score 96; falende audits: color-contrast (68×). Een automatische test vangt maar een deel van WCAG: toetsenbord, focus en betekenis blijven handwerk"
+   ]
+  },
+  "WCAG-02": {
+   "status": "fail",
+   "msgs": [
+    "FAIL: contrast onvoldoende op 68 element(en), bv. <span class=\"wd\" style=\"opacity: 0.16;\"> | <span class=\"wd\"> | <span class=\"wd\">"
+   ]
+  },
+  "PERF-11": {
+   "status": "info",
+   "msgs": [
+    "INFO: geen CrUX-velddata (te weinig echte Chrome-bezoekers): enkel labcijfers beschikbaar"
+   ]
+  },
+  "PERF-05": {
+   "status": "warn",
+   "msgs": [
+    "WARN: PSI 'unused-javascript': besparing ±27 KB"
+   ]
+  },
+  "WCAG-04": {
+   "status": "ok",
+   "msgs": [
+    "OK: viewport: width=device-width, initial-scale=1, viewport-fit=cover"
+   ]
+  },
+  "WCAG-05": {
+   "status": "ok",
+   "msgs": [
+    "OK: 6 velden, 0 zonder gekoppeld label (for/aria): kan vals alarm zijn bij label-wrapping: "
+   ]
+  },
+  "WCAG-06": {
+   "status": "ok",
+   "msgs": [
+    "OK: skip-link aanwezig"
+   ]
+  }
+ },
+ "auto_prev": {},
+ "runs": [
+  {
+   "at": "2026-12-08T12:41:10",
+   "url": "https://waviprint.be"
+  }
+ ],
+ "paths": [],
+ "eaa": false,
+ "last_run": "2026-12-08T12:41:10",
+ "domain": "waviprint.be"
+}
